@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tech Commerce Solutions - Sua parceira em tecnologia. Computadores, notebooks, periféricos, equipamentos gamer e serviços de TI.">
+    <meta name="keywords" content="computadores, notebooks, periféricos, equipamentos gamer, assistência técnica, TI">
+    <meta name="author" content="Tech Commerce Solutions">
+    <title>Tech Commerce Solutions | Portal Institucional</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ============================================ -->
+    <!-- 1. CABEÇALHO (HEADER) -->
+    <!-- ============================================ -->
+    <header id="header">
+        <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="#" id="logo">
+                    <i class="bi bi-cpu-fill brand-icon"></i>
+                    <span class="brand-text">Tech<span class="brand-highlight">Commerce</span></span>
+                </a>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" 
+                        aria-controls="navbarContent" aria-expanded="false" aria-label="Abrir menu de navegação" id="mobileMenuBtn">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu de Navegação -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav ms-auto me-3" id="navLinks">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#hero" id="navHome">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicos" id="navServicos">Serviços</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#produtos" id="navProdutos">Produtos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sobre" id="navSobre">Sobre</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contato" id="navContato">Contato</a>
+                        </li>
+                    </ul>
+
+                    <!-- Dark Mode Toggle -->
+                    <button class="btn-theme-toggle me-2" id="themeToggle" aria-label="Alternar modo escuro">
+                        <i class="bi bi-moon-fill" id="themeIcon"></i>
+                    </button>
+
+                    <!-- Botão de Contato -->
+                    <a href="#contato" class="btn btn-primary-custom" id="headerContactBtn">
+                        <i class="bi bi-chat-dots-fill"></i> Fale Conosco
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============================================ -->
+    <!-- 2. BANNER PRINCIPAL (HERO SECTION) -->
+    <!-- ============================================ -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="container hero-content">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-7">
+                    <span class="hero-badge" id="heroBadge">
+                        <i class="bi bi-lightning-fill"></i> Tecnologia de Ponta
+                    </span>
+                    <h1 class="hero-title" id="heroTitle">
+                        Tech Commerce <span class="gradient-text">Solutions</span>
+                    </h1>
+                    <p class="hero-tagline" id="heroTagline">
+                        Inovação que transforma. Tecnologia que conecta.
+                    </p>
+                    <p class="hero-subtitle" id="heroSubtitle">
+                        Sua parceira completa em tecnologia. Oferecemos computadores, notebooks, 
+                        periféricos de alta performance e serviços especializados de TI para 
+                        impulsionar o seu negócio.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#produtos" class="btn btn-hero-primary" id="heroCtaBtn">
+                            <i class="bi bi-bag-fill"></i> Conheça Nossos Produtos
+                        </a>
+                        <a href="#servicos" class="btn btn-hero-secondary" id="heroServicesBtn">
+                            <i class="bi bi-gear-fill"></i> Nossos Serviços
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="500">0</span>+
+                            <span class="stat-label">Clientes Atendidos</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="1200">0</span>+
+                            <span class="stat-label">Produtos Vendidos</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="10">0</span>+
+                            <span class="stat-label">Anos de Experiência</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                    <div class="hero-image-wrapper">
+                        <img src="img/hero-bg.png" alt="Tecnologia de ponta" class="hero-image" id="heroImage">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Scroll Indicator -->
+        <a href="#servicos" class="scroll-indicator" id="scrollIndicator" aria-label="Rolar para baixo">
+            <i class="bi bi-chevron-double-down"></i>
+        </a>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 3. SEÇÃO DE SERVIÇOS -->
+    <!-- ============================================ -->
+    <section id="servicos" class="services-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" id="servicosBadge">Nossos Serviços</span>
+                <h2 class="section-title" id="servicosTitle">Soluções Completas em <span class="gradient-text">Tecnologia</span></h2>
+                <p class="section-description" id="servicosDesc">
+                    Oferecemos uma gama completa de serviços para atender todas as suas necessidades tecnológicas.
+                </p>
+            </div>
+
+            <div class="row g-4" id="servicesGrid">
+                <!-- Serviço 1: Venda de Computadores -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card" id="serviceCard1">
+                        <div class="service-icon">
+                            <i class="bi bi-pc-display"></i>
+                        </div>
+                        <h3 class="service-title">Venda de Computadores</h3>
+                        <p class="service-text">Desktops e notebooks das melhores marcas com configurações personalizadas para sua necessidade.</p>
+                        <a href="#produtos" class="service-link">
+                            Saiba mais <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Serviço 2: Assistência Técnica -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card" id="serviceCard2">
+                        <div class="service-icon">
+                            <i class="bi bi-tools"></i>
+                        </div>
+                        <h3 class="service-title">Assistência Técnica</h3>
+                        <p class="service-text">Manutenção preventiva e corretiva com profissionais certificados e garantia de qualidade.</p>
+                        <a href="#contato" class="service-link">
+                            Saiba mais <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Serviço 3: Equipamentos Gamer -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card" id="serviceCard3">
+                        <div class="service-icon">
+                            <i class="bi bi-controller"></i>
+                        </div>
+                        <h3 class="service-title">Equipamentos Gamer</h3>
+                        <p class="service-text">Setup gamer completo com os melhores periféricos, monitores e acessórios de alta performance.</p>
+                        <a href="#produtos" class="service-link">
+                            Saiba mais <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Serviço 4: Infraestrutura de TI -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card" id="serviceCard4">
+                        <div class="service-icon">
+                            <i class="bi bi-hdd-network-fill"></i>
+                        </div>
+                        <h3 class="service-title">Infraestrutura de TI</h3>
+                        <p class="service-text">Projetos de rede, servidores, cloud computing e soluções empresariais sob medida.</p>
+                        <a href="#contato" class="service-link">
+                            Saiba mais <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 4. SEÇÃO DE PRODUTOS (com Carrossel) -->
+    <!-- ============================================ -->
+    <section id="produtos" class="products-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" id="produtosBadge">Nossos Produtos</span>
+                <h2 class="section-title" id="produtosTitle">Produtos em <span class="gradient-text">Destaque</span></h2>
+                <p class="section-description" id="produtosDesc">
+                    Confira os produtos mais vendidos da nossa loja. Qualidade garantida com os melhores preços.
+                </p>
+            </div>
+
+            <!-- Carrossel de Produtos (Bootstrap Carousel) -->
+            <div id="productCarousel" class="carousel slide d-md-none" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Produto 1"></button>
+                    <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1" aria-label="Produto 2"></button>
+                    <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2" aria-label="Produto 3"></button>
+                    <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="3" aria-label="Produto 4"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="product-card">
+                            <div class="product-badge">Mais Vendido</div>
+                            <div class="product-image-wrapper">
+                                <img src="img/notebook-gamer.png" alt="Notebook Gamer Pro X" class="product-image">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">Notebook Gamer Pro X</h3>
+                                <p class="product-specs">Intel i9 | RTX 4070 | 32GB RAM | 1TB SSD</p>
+                                <div class="product-price-row">
+                                    <span class="product-price">R$ 7.999,00</span>
+                                    <span class="product-installment">12x de R$ 666,58</span>
+                                </div>
+                                <button class="btn btn-buy" onclick="addToCart('Notebook Gamer Pro X')">
+                                    <i class="bi bi-cart-plus-fill"></i> Comprar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="product-card">
+                            <div class="product-badge badge-new">Novo</div>
+                            <div class="product-image-wrapper">
+                                <img src="img/desktop-gamer.png" alt="PC Desktop Ultimate" class="product-image">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">PC Desktop Ultimate</h3>
+                                <p class="product-specs">AMD Ryzen 9 | RTX 4080 | 64GB RAM | 2TB SSD</p>
+                                <div class="product-price-row">
+                                    <span class="product-price">R$ 12.499,00</span>
+                                    <span class="product-installment">12x de R$ 1.041,58</span>
+                                </div>
+                                <button class="btn btn-buy" onclick="addToCart('PC Desktop Ultimate')">
+                                    <i class="bi bi-cart-plus-fill"></i> Comprar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="product-card">
+                            <div class="product-badge badge-promo">Promoção</div>
+                            <div class="product-image-wrapper">
+                                <img src="img/mouse-gamer.png" alt="Mouse Gamer RGB Elite" class="product-image">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">Mouse Gamer RGB Elite</h3>
+                                <p class="product-specs">25.600 DPI | 6 Botões | Sensor Óptico | Wireless</p>
+                                <div class="product-price-row">
+                                    <span class="product-price">R$ 299,90</span>
+                                    <span class="product-installment">3x de R$ 99,97</span>
+                                </div>
+                                <button class="btn btn-buy" onclick="addToCart('Mouse Gamer RGB Elite')">
+                                    <i class="bi bi-cart-plus-fill"></i> Comprar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="product-card">
+                            <div class="product-badge badge-destaque">Destaque</div>
+                            <div class="product-image-wrapper">
+                                <img src="img/monitor-ultrawide.png" alt="Monitor Ultrawide 34 polegadas" class="product-image">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">Monitor Ultrawide 34"</h3>
+                                <p class="product-specs">WQHD | 165Hz | 1ms | Curvo | HDR400</p>
+                                <div class="product-price-row">
+                                    <span class="product-price">R$ 3.299,00</span>
+                                    <span class="product-installment">12x de R$ 274,92</span>
+                                </div>
+                                <button class="btn btn-buy" onclick="addToCart('Monitor Ultrawide 34')">
+                                    <i class="bi bi-cart-plus-fill"></i> Comprar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+
+            <!-- Grid de Produtos (Desktop) -->
+            <div class="row g-4 d-none d-md-flex" id="productsGrid">
+                <!-- Produto 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card" id="product1">
+                        <div class="product-badge">Mais Vendido</div>
+                        <div class="product-image-wrapper">
+                            <img src="img/notebook-gamer.png" alt="Notebook Gamer Pro X" class="product-image" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Notebook Gamer Pro X</h3>
+                            <p class="product-specs">Intel i9 | RTX 4070 | 32GB RAM | 1TB SSD</p>
+                            <div class="product-price-row">
+                                <span class="product-price">R$ 7.999,00</span>
+                                <span class="product-installment">12x de R$ 666,58</span>
+                            </div>
+                            <button class="btn btn-buy" id="buyBtn1" onclick="addToCart('Notebook Gamer Pro X')">
+                                <i class="bi bi-cart-plus-fill"></i> Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card" id="product2">
+                        <div class="product-badge badge-new">Novo</div>
+                        <div class="product-image-wrapper">
+                            <img src="img/desktop-gamer.png" alt="PC Desktop Ultimate" class="product-image" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">PC Desktop Ultimate</h3>
+                            <p class="product-specs">AMD Ryzen 9 | RTX 4080 | 64GB RAM | 2TB SSD</p>
+                            <div class="product-price-row">
+                                <span class="product-price">R$ 12.499,00</span>
+                                <span class="product-installment">12x de R$ 1.041,58</span>
+                            </div>
+                            <button class="btn btn-buy" id="buyBtn2" onclick="addToCart('PC Desktop Ultimate')">
+                                <i class="bi bi-cart-plus-fill"></i> Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card" id="product3">
+                        <div class="product-badge badge-promo">Promoção</div>
+                        <div class="product-image-wrapper">
+                            <img src="img/mouse-gamer.png" alt="Mouse Gamer RGB Elite" class="product-image" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Mouse Gamer RGB Elite</h3>
+                            <p class="product-specs">25.600 DPI | 6 Botões | Sensor Óptico | Wireless</p>
+                            <div class="product-price-row">
+                                <span class="product-price">R$ 299,90</span>
+                                <span class="product-installment">3x de R$ 99,97</span>
+                            </div>
+                            <button class="btn btn-buy" id="buyBtn3" onclick="addToCart('Mouse Gamer RGB Elite')">
+                                <i class="bi bi-cart-plus-fill"></i> Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card" id="product4">
+                        <div class="product-badge badge-destaque">Destaque</div>
+                        <div class="product-image-wrapper">
+                            <img src="img/monitor-ultrawide.png" alt="Monitor Ultrawide 34 polegadas" class="product-image" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Monitor Ultrawide 34"</h3>
+                            <p class="product-specs">WQHD | 165Hz | 1ms | Curvo | HDR400</p>
+                            <div class="product-price-row">
+                                <span class="product-price">R$ 3.299,00</span>
+                                <span class="product-installment">12x de R$ 274,92</span>
+                            </div>
+                            <button class="btn btn-buy" id="buyBtn4" onclick="addToCart('Monitor Ultrawide 34')">
+                                <i class="bi bi-cart-plus-fill"></i> Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 5. SEÇÃO SOBRE A EMPRESA -->
+    <!-- ============================================ -->
+    <section id="sobre" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" id="sobreBadge">Quem Somos</span>
+                <h2 class="section-title" id="sobreTitle">Conheça a <span class="gradient-text">Tech Commerce</span></h2>
+                <p class="section-description" id="sobreDesc">
+                    Há mais de 10 anos no mercado, entregamos tecnologia de qualidade com atendimento personalizado.
+                </p>
+            </div>
+
+            <div class="row g-4 align-items-stretch" id="aboutGrid">
+                <!-- Missão -->
+                <div class="col-md-4">
+                    <div class="about-card" id="aboutMissao">
+                        <div class="about-icon">
+                            <i class="bi bi-bullseye"></i>
+                        </div>
+                        <h3 class="about-card-title">Missão</h3>
+                        <p class="about-card-text">
+                            Fornecer soluções tecnológicas inovadoras e acessíveis, contribuindo para o crescimento 
+                            e a transformação digital de nossos clientes, com excelência em atendimento e suporte.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Visão -->
+                <div class="col-md-4">
+                    <div class="about-card" id="aboutVisao">
+                        <div class="about-icon">
+                            <i class="bi bi-eye-fill"></i>
+                        </div>
+                        <h3 class="about-card-title">Visão</h3>
+                        <p class="about-card-text">
+                            Ser referência nacional em comércio eletrônico de tecnologia, reconhecida pela qualidade 
+                            dos produtos, inovação constante e pelo compromisso com a satisfação do cliente.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Valores -->
+                <div class="col-md-4">
+                    <div class="about-card" id="aboutValores">
+                        <div class="about-icon">
+                            <i class="bi bi-heart-fill"></i>
+                        </div>
+                        <h3 class="about-card-title">Valores</h3>
+                        <p class="about-card-text">
+                            Inovação, transparência, compromisso com o cliente, qualidade, trabalho em equipe 
+                            e responsabilidade social. Esses pilares guiam todas as nossas ações.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SEÇÃO DE CONTATO -->
+    <!-- ============================================ -->
+    <section id="contato" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" id="contatoBadge">Contato</span>
+                <h2 class="section-title" id="contatoTitle">Fale <span class="gradient-text">Conosco</span></h2>
+                <p class="section-description" id="contatoDesc">
+                    Tem alguma dúvida ou precisa de um orçamento? Entre em contato conosco!
+                </p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-8">
+                    <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="inputNome" placeholder="Seu nome" required>
+                                    <label for="inputNome">Nome Completo</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control" id="inputEmail" placeholder="seu@email.com" required>
+                                    <label for="inputEmail">E-mail</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="tel" class="form-control" id="inputTelefone" placeholder="(00) 00000-0000">
+                                    <label for="inputTelefone">Telefone</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="inputAssunto" class="form-label-custom">Assunto</label>
+                                    <select class="form-select" id="inputAssunto" required>
+                                        <option value="" selected disabled>Selecione</option>
+                                        <option value="vendas">Vendas</option>
+                                        <option value="suporte">Suporte Técnico</option>
+                                        <option value="orcamento">Orçamento</option>
+                                        <option value="outros">Outros</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control" id="inputMensagem" placeholder="Sua mensagem" style="height: 140px" required></textarea>
+                                    <label for="inputMensagem">Mensagem</label>
+                                </div>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-submit" id="submitBtn">
+                                    <i class="bi bi-send-fill"></i> Enviar Mensagem
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 6. RODAPÉ (FOOTER) -->
+    <!-- ============================================ -->
+    <footer id="footer" class="footer-section">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Sobre -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo" id="footerLogo">
+                            <i class="bi bi-cpu-fill"></i>
+                            <span>Tech<span class="brand-highlight">Commerce</span></span>
+                        </a>
+                        <p class="footer-text">
+                            Sua parceira em tecnologia desde 2014. Oferecemos os melhores produtos e serviços 
+                            em informática e equipamentos gamer.
+                        </p>
+                        <!-- Redes Sociais -->
+                        <div class="social-links" id="socialLinks">
+                            <a href="#" class="social-link" id="socialFacebook" aria-label="Facebook" title="Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="#" class="social-link" id="socialInstagram" aria-label="Instagram" title="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" id="socialTwitter" aria-label="Twitter" title="Twitter">
+                                <i class="bi bi-twitter-x"></i>
+                            </a>
+                            <a href="#" class="social-link" id="socialYoutube" aria-label="YouTube" title="YouTube">
+                                <i class="bi bi-youtube"></i>
+                            </a>
+                            <a href="#" class="social-link" id="socialLinkedin" aria-label="LinkedIn" title="LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Links Rápidos -->
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Links Rápidos</h4>
+                    <ul class="footer-links" id="footerQuickLinks">
+                        <li><a href="#hero">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#produtos">Produtos</a></li>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+
+                <!-- Serviços -->
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Serviços</h4>
+                    <ul class="footer-links" id="footerServiceLinks">
+                        <li><a href="#servicos">Venda de Computadores</a></li>
+                        <li><a href="#servicos">Assistência Técnica</a></li>
+                        <li><a href="#servicos">Equipamentos Gamer</a></li>
+                        <li><a href="#servicos">Infraestrutura de TI</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contato -->
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Contato</h4>
+                    <ul class="footer-contact" id="footerContactInfo">
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Av. Djalma Batista, 1661 - Chapada, Manaus - AM, 69050-010</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone-fill"></i>
+                            <span>(92) 3333-4455</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            <span>contato@techcommerce.com.br</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-clock-fill"></i>
+                            <span>Seg - Sex: 08h às 18h | Sáb: 08h às 13h</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Direitos Autorais -->
+            <div class="footer-bottom" id="footerBottom">
+                <hr class="footer-divider">
+                <div class="text-center">
+                    <p class="copyright" id="copyrightText">
+                        &copy; <span id="currentYear"></span> Tech Commerce Solutions. Todos os direitos reservados.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Toast de Notificação -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer">
+        <div id="cartToast" class="toast align-items-center border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body" id="toastBody">
+                    <i class="bi bi-check-circle-fill text-success"></i> Produto adicionado ao carrinho!
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Fechar"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
